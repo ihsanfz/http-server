@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ihsan/http-servercopy/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

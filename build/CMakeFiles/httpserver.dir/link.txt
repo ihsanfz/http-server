@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/httpserver.dir/link.d CMakeFiles/httpserver.dir/server.c.o -o httpserver

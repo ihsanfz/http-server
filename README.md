@@ -1,12 +1,12 @@
 # C HTTP server
 
-Lightweight HTTP  server written in C with concurrency, file serving, directory listings and other features.
+Lightweight, multithreaded HTTP/1.1 server written in C with `GET` and `HEAD` support, required `Host` header validation, static file serving, and directory listings.
 
 
 ## Building
 ### Requirements
 - C Compiler
-- CMake 3.10+
+- CMake 3.16+
 
 ### Build Instructions
 
@@ -16,21 +16,20 @@ git clone https://github.com/ihsanfz/http-server.git
 cd http-server
 ```
 
-Build the project:
-```
-cmake -S . -B build
-cmake --build build
-cd build
-```
-
 Create server root directory (add files to be served here):
 ```
 mkdir files
 ```
 
+Build the project:
+```
+cmake -S . -B build
+cmake --build build
+```
+
 Run the server:
 ```
-./httpserver
+./build/httpserver
 ```
 
 ## Screenshots

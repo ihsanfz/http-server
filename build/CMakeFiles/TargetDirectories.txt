@@ -1,0 +1,3 @@
+/home/ihsan/http-servercopy/build/CMakeFiles/httpserver.dir
+/home/ihsan/http-servercopy/build/CMakeFiles/edit_cache.dir
+/home/ihsan/http-servercopy/build/CMakeFiles/rebuild_cache.dir
